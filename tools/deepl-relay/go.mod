@@ -3,7 +3,7 @@ module github.com/NightlyRevenger/TataruHelper/tools/deepl-relay
 go 1.27
 
 require (
-	github.com/andybalholm/brotli v1.0.6
+	github.com/andybalholm/brotli v1.2.7
 	github.com/refraction-networking/utls v1.8.2
 )
 
